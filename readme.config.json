@@ -4,18 +4,6 @@
   "kind": "profile",
   "profile": {
     "login": "DavidNiessen",
-    "name": "David Nießen",
-    "roles": [
-      "Software Engineer",
-      "building cloud-native systems",
-      "Kotlin & Spring on the JVM",
-      "Kubernetes on AWS",
-      "shipping with GitHub Actions"
-    ],
-    "bio": "",
-    "company": "Axel Springer SE",
-    "pronouns": "",
-    "birthday": "2004-12-31",
     "location": {
       "city": "Berlin",
       "latitude": 52.52,
@@ -51,10 +39,6 @@
   },
   "project": {
     "repo": "octocat/aurora",
-    "name": "",
-    "tagline": "A tiny, fast design-token compiler for multi-brand UI kits.",
-    "logo": "",
-    "homepage": "",
     "packages": {
       "npm": "",
       "pypi": "",
@@ -81,7 +65,14 @@
           "id": "hero",
           "type": "hero",
           "options": {
-            "title": "",
+            "title": "David Nießen",
+            "roles": [
+              "Software Engineer",
+              "building cloud-native systems",
+              "Kotlin & Spring on the JVM",
+              "Kubernetes on AWS",
+              "shipping with GitHub Actions"
+            ],
             "typewriter": true,
             "greeting": true,
             "emblem": "kotlin",
@@ -164,6 +155,11 @@
               "react",
               "playwright"
             ],
+            "name": "David Nießen",
+            "role": "Software Engineer",
+            "company": "Axel Springer SE",
+            "pronouns": "",
+            "birthday": "2004-12-31",
             "chrome": true,
             "statusBar": true,
             "tab": "[{login}] 0:zsh*",
@@ -237,6 +233,7 @@
           "options": {
             "label": "3d skyline · last 12 months",
             "rotation": "spin",
+            "frameRate": "smooth",
             "color": "heat"
           }
         }
