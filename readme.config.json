@@ -54,7 +54,7 @@
     "border": 1,
     "texture": "dots",
     "motion": "full",
-    "surface": true
+    "surface": false
   },
   "layout": [
     {
