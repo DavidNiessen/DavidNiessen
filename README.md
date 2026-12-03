@@ -66,8 +66,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/DavidNiessen/soundwave"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-1-light.svg"><img alt="pinned project 1" src="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-1-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/DavidNiessen/termwire"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-2-light.svg"><img alt="pinned project 2" src="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-2-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/DavidNiessen/termwire"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-1-light.svg"><img alt="pinned project 1" src="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-1-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/DavidNiessen/soundwave"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-2-light.svg"><img alt="pinned project 2" src="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-2-dark.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
