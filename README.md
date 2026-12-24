@@ -76,8 +76,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/DavidNiessen/lexicon-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-5-light.svg"><img alt="pinned project 5" src="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-5-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/DavidNiessen/skills"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-6-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-6-light.svg"><img alt="pinned project 6" src="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-6-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/DavidNiessen/skills"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-5-light.svg"><img alt="pinned project 5" src="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-5-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/DavidNiessen/xrpc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-6-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-6-light.svg"><img alt="pinned project 6" src="https://raw.githubusercontent.com/DavidNiessen/DavidNiessen/readme-studio/project-6-dark.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
