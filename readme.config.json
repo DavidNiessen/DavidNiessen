@@ -114,6 +114,96 @@
       ]
     },
     {
+      "id": "rx8xs4ef",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "project-1",
+          "type": "project",
+          "options": {
+            "source": "pinned",
+            "index": 1,
+            "repo": "",
+            "stats": true,
+            "accent": "runner",
+            "number": true
+          }
+        },
+        {
+          "id": "project-2",
+          "type": "project",
+          "options": {
+            "source": "pinned",
+            "index": 2,
+            "repo": "",
+            "stats": true,
+            "accent": "runner",
+            "number": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "rx8xs1ecg",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "project-3",
+          "type": "project",
+          "options": {
+            "source": "pinned",
+            "index": 3,
+            "repo": "",
+            "stats": true,
+            "accent": "runner",
+            "number": true
+          }
+        },
+        {
+          "id": "project-4",
+          "type": "project",
+          "options": {
+            "source": "pinned",
+            "index": 4,
+            "repo": "",
+            "stats": true,
+            "accent": "runner",
+            "number": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "r-projects-3",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "project-5",
+          "type": "project",
+          "options": {
+            "source": "pinned",
+            "index": 5,
+            "repo": "",
+            "stats": true,
+            "accent": "runner",
+            "number": true
+          }
+        },
+        {
+          "id": "project-6",
+          "type": "project",
+          "options": {
+            "source": "pinned",
+            "index": 6,
+            "repo": "",
+            "stats": true,
+            "accent": "runner",
+            "number": true
+          }
+        }
+      ]
+    },
+    {
       "id": "rx8xs4dv4",
       "align": "center",
       "blocks": [
@@ -363,96 +453,6 @@
             "rows": 6,
             "clock": true,
             "flaps": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "rx8xs4ef",
-      "align": "center",
-      "blocks": [
-        {
-          "id": "project-1",
-          "type": "project",
-          "options": {
-            "source": "pinned",
-            "index": 1,
-            "repo": "",
-            "stats": true,
-            "accent": "runner",
-            "number": true
-          }
-        },
-        {
-          "id": "project-2",
-          "type": "project",
-          "options": {
-            "source": "pinned",
-            "index": 2,
-            "repo": "",
-            "stats": true,
-            "accent": "runner",
-            "number": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "rx8xs1ecg",
-      "align": "center",
-      "blocks": [
-        {
-          "id": "project-3",
-          "type": "project",
-          "options": {
-            "source": "pinned",
-            "index": 3,
-            "repo": "",
-            "stats": true,
-            "accent": "runner",
-            "number": true
-          }
-        },
-        {
-          "id": "project-4",
-          "type": "project",
-          "options": {
-            "source": "pinned",
-            "index": 4,
-            "repo": "",
-            "stats": true,
-            "accent": "runner",
-            "number": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "r-projects-3",
-      "align": "center",
-      "blocks": [
-        {
-          "id": "project-5",
-          "type": "project",
-          "options": {
-            "source": "pinned",
-            "index": 5,
-            "repo": "",
-            "stats": true,
-            "accent": "runner",
-            "number": true
-          }
-        },
-        {
-          "id": "project-6",
-          "type": "project",
-          "options": {
-            "source": "pinned",
-            "index": 6,
-            "repo": "",
-            "stats": true,
-            "accent": "runner",
-            "number": true
           }
         }
       ]
