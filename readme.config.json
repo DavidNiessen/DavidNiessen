@@ -198,6 +198,20 @@
       ]
     },
     {
+      "id": "rx8xs6yj9",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "divider-2",
+          "type": "divider",
+          "options": {
+            "style": "comet",
+            "ornament": true
+          }
+        }
+      ]
+    },
+    {
       "id": "rx8xs4dv4",
       "align": "center",
       "blocks": [
@@ -275,20 +289,6 @@
       ]
     },
     {
-      "id": "rx8xs6yj9",
-      "align": "center",
-      "blocks": [
-        {
-          "id": "divider-2",
-          "type": "divider",
-          "options": {
-            "style": "comet",
-            "ornament": true
-          }
-        }
-      ]
-    },
-    {
       "id": "rx8xs53nb",
       "align": "center",
       "blocks": [
@@ -326,20 +326,6 @@
                 ]
               }
             ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "rx8xs6rwi",
-      "align": "center",
-      "blocks": [
-        {
-          "id": "divider-3",
-          "type": "divider",
-          "options": {
-            "style": "comet",
-            "ornament": true
           }
         }
       ]
