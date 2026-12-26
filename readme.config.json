@@ -28,12 +28,6 @@
         "label": "Instagram",
         "url": "https://niessen.dev/ig",
         "handle": "niessen.dev/ig"
-      },
-      {
-        "icon": "github",
-        "label": "GitHub",
-        "url": "https://github.com/DavidNiessen",
-        "handle": "@DavidNiessen"
       }
     ]
   },
